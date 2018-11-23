@@ -4,7 +4,7 @@
 
 Практический семинар "Визуализация структур в UCSF Chimera" длительностью 2 академических часа поможет студентам научиться подготавливать качественные иллюстрации для научных работ. На семинаре будут рассмотрены основные приемы работы с программой [UCSF Chimera](https://www.cgl.ucsf.edu/chimera/).
 
-![Example](https://github.com/moleculadesigner/Chimera-Workshop/blob/master/guide-src/Figures/Protein.pdf)
+![Example](https://github.com/moleculadesigner/Chimera-Workshop/blob/master/guide-src/Figures/Chimera-render.png)
 
 ## Когда
 
