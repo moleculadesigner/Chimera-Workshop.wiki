@@ -21,3 +21,4 @@
 ## Программа семинара
 
 * [ПДФ-файл с заданиями](https://github.com/moleculadesigner/Chimera-Workshop/blob/master/Guide.pdf)
+* [Файлы со структурами](https://github.com/moleculadesigner/Chimera-Workshop/tree/master/pdbs)
