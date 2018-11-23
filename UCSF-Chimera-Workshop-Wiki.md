@@ -22,3 +22,8 @@
 
 * [ПДФ-файл с заданиями](https://github.com/moleculadesigner/Chimera-Workshop/blob/master/Guide.pdf)
 * [Файлы со структурами](https://github.com/moleculadesigner/Chimera-Workshop/tree/master/pdbs)
+
+## Написать автору
+moleculadesigner@gmail.com
+
+TG: [@LuckAttractor](https://t.me/LuckAttractor)
